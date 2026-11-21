@@ -261,11 +261,11 @@
     displayName = "MailCraft";
     genericName = "Mail Client";
     comment = "Read and write mail, keep a calendar, contacts and tasks";
-    version = "0.13.0";
+    version = "0.14.0";
     owner = "UCS-Care-Group";
     sources = {
-      x86_64-linux.hash = "sha256-U3EA+kbWS3GHtq31FSSbBq2zH/f8cnilMlaB5eavY+g=";
-      aarch64-linux.hash = "sha256-UBI484edFDQwwicraYbTNwdiUl3bEDUQnEE+B60u7cM=";
+      x86_64-linux.hash = "sha256-hUOySbab1ITh+yA6NZDAwhAmYBOA+AsCsOUb0fc/xKY=";
+      aarch64-linux.hash = "sha256-C7vfHB2zRPTofYi02VVzyJ2a5b/MR/nEXgD68j2wy3s=";
       icon = {
         url = "https://raw.githubusercontent.com/UCS-Care-Group/mailcraft/refs/heads/main/assets/app-icon/hicolor/scalable/apps/io.github.billsecond.mailcraft.svg";
         hash = "sha256-sVP+1DXNXMXvpAhAiXe23rVJb0ryF/4ALD36efS5bFM=";
@@ -335,11 +335,11 @@
     displayName = "SolidCraft";
     genericName = "3D CAD";
     comment = "Parametric 3D CAD: sketch, constrain, extrude, and change a parameter to rebuild";
-    version = "0.44.1";
+    version = "0.45.0";
     owner = "tangency-labs";
     sources = {
-      x86_64-linux.hash = "sha256-bkcr1/VXo8BWTkVIxGCxuE2QYjfGivMn5X2UaxPlHPQ=";
-      aarch64-linux.hash = "sha256-MsFnJ17w9kU0QVhEkq9fmN1q0ljVQ9Wn7PXPtfc/HOY=";
+      x86_64-linux.hash = "sha256-rEUzhf/UXtWcYQS8wwqgHLhTvP4zi96qfkLCTMbNHC8=";
+      aarch64-linux.hash = "sha256-+GMh8Irtty96PYJXFRZUg9YAlf+9enEM1iO1exH8YJs=";
       icon = {
         url = "https://raw.githubusercontent.com/tangency-labs/solidcraft/refs/heads/main/assets/icons/app/linux/exports/hicolor/256x256/apps/io.tangencylabs.solidcraft.png";
         hash = "sha256-caPkknIFcc9XL6pR2Gp/916dfeoJFhQrUd6DW/hXxa8=";
