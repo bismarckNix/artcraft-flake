@@ -33,10 +33,10 @@
     displayName = "AniCraft";
     genericName = "Animation Studio";
     comment = "Draw and animate 2D vector art on a timeline";
-    version = "0.2.1";
+    version = "0.3.0";
     sources = {
-      x86_64-linux.hash = "sha256-NSRWOE0egvNz2DbcvNnxRzsWA8XJx7GF12MhhHAJGzE=";
-      aarch64-linux.hash = "sha256-IY7FSdMBojUkFjhY3GC7FYRWI3TnWvVeefVI8Uconf8=";
+      x86_64-linux.hash = "sha256-L27QHg5P+hfF13EieDYRPgMjqAbuCn2L41MKAAMiyRE=";
+      aarch64-linux.hash = "sha256-1oLvXrRmUcLZqmw0FuS294ojCQ1nMsXiahocOObeRsM=";
       icon.hash = "sha256-jMSU1Y5ZJ8hgAbcNkU49d8yLu5bfT7nGAGv/t7aqzSE=";
     };
     noSettings = true;
@@ -71,10 +71,10 @@
     displayName = "CADCraft";
     genericName = "Computer-Aided Design";
     comment = "Draft, dimension and plot 2D drawings; open DXF and DWG files";
-    version = "0.20.1";
+    version = "0.21.0";
     sources = {
-      x86_64-linux.hash = "sha256-56XSRFAP5FzKv6hcYywl7NofsDeZwxjZrVQfZbFQ548=";
-      aarch64-linux.hash = "sha256-nHJbnYpNKwm60GF1xRy7pPlbcYtscMPeNfqkoAfkqSE=";
+      x86_64-linux.hash = "sha256-/0EjR48Y5afp0GeMHdkTHt5yho8r/UIB4JuJvpxcde4=";
+      aarch64-linux.hash = "sha256-EsiXE5i8AFR13WGL2Hy6mdrU94y5DGlDJdUu+jt2E98=";
       icon = {
         url = "https://raw.githubusercontent.com/storytold/cadcraft/main/assets/app-icon/cadcraft-256.png";
         hash = "sha256-99cPBgscUQDnZvQbthaOPqyOtwwhkUxYQM1NiRAFI0E=";
@@ -106,11 +106,11 @@
     displayName = "Craft Launcher";
     genericName = "App Launcher";
     comment = "Install, update and launch the Craft App Suite";
-    version = "0.19.2";
+    version = "0.20.7";
     assetPrefix = "artcraft-launcher";
     sources = {
-      x86_64-linux.hash = "sha256-AhgImRbWC00oiCXRVC8Tyyyl+2kUGPQQIgH0OoTRvns=";
-      aarch64-linux.hash = "sha256-2inZCuTWiDk2/IDI+DlXH/EuFF09eYpKXmH7yhrTPsg=";
+      x86_64-linux.hash = "sha256-AaRAeB1YaljFViTn6LFTbRPdxDOfHeuzltdrr3ynnEI=";
+      aarch64-linux.hash = "sha256-r3oHv67Y23AF9CDPA1kIa2VLIR/6zEpyz81PmApaVpU=";
       icon = {
         url = "https://raw.githubusercontent.com/storytold/craft-launcher/refs/heads/main/assets/app-icon/artcraft-launcher.svg";
         hash = "sha256-+Hr4G2+kEdqIIO7Sv9zFTA7pzUU7ToaMZPVsadsULQ4=";
@@ -132,10 +132,10 @@
     displayName = "DeckCraft";
     genericName = "Presentation";
     comment = "Create and present slide decks";
-    version = "0.18.1";
+    version = "0.20.0";
     sources = {
-      x86_64-linux.hash = "sha256-aN+fBA0/bEzkqQSq3sYzlh+hmSSPChqjZvpkWXrgmGc=";
-      aarch64-linux.hash = "sha256-iUyx3HlGkY/+bwzc4y2eIVfRSfrqZzdjgWQIPV5WJhU=";
+      x86_64-linux.hash = "sha256-VTQ/s7Lcsf/KNWI7D4Mhze5ZY57frSxmowv7qWAFjtA=";
+      aarch64-linux.hash = "sha256-xWyqC08YOif176AWikRvqstHhn9csVOucJ/b3C53H0Y=";
       icon = {
         url = "https://raw.githubusercontent.com/storytold/deckcraft/refs/heads/main/assets/app-icon/hicolor/scalable/apps/ai.storyteller.deckcraft.svg";
         hash = "sha256-I+7cR+FM6m9MxnJLE67D5mjk4Bd/bO4fBy9Cg4Xg5t0=";
@@ -154,10 +154,10 @@
     displayName = "DesignCraft";
     genericName = "Page Layout";
     comment = "Lay out magazines, books and print documents";
-    version = "0.20.1";
+    version = "0.22.0";
     sources = {
-      x86_64-linux.hash = "sha256-+db9a7GkIYUCQ8DUvkQjVxOp7Fsm+L8dW6h6/Pj5FTQ=";
-      aarch64-linux.hash = "sha256-FOZBLMixVjNXHAsJhpuJ8j6irGGz5oGbOyYoTpK2hpM=";
+      x86_64-linux.hash = "sha256-+EjUZ+RixAjcqxZtcPTBtKhHzA0pdeWTRB8D11Kn76Q=";
+      aarch64-linux.hash = "sha256-7c5lBK6BhGwQxKKFM83mU5/zSEz2n+dn0BHa14Ne+9k=";
       icon.hash = "sha256-wlS3YBxzDMCwoC+0S7rWgeSdyJ8vhKztDH6pxNTmHLw=";
     };
     categories = [ "Graphics" "Publishing" ];
@@ -167,10 +167,10 @@
     displayName = "EffectCraft";
     genericName = "Motion Graphics Editor";
     comment = "Motion graphics and visual effects compositor";
-    version = "0.24.1";
+    version = "0.26.0";
     sources = {
-      x86_64-linux.hash = "sha256-n4oWz3QUfJ4qw7ZfpvW+lqPhDq2S3fCNVE9dOZCtZNw=";
-      aarch64-linux.hash = "sha256-iYmPo0buXFmzgV8k2zGBeMojpLWTdpvdhA2oH3L00G8=";
+      x86_64-linux.hash = "sha256-NLs6oo4HrZEGUTN7VkiNjyMeXo/GQ9pmeCeeZgeyXos=";
+      aarch64-linux.hash = "sha256-pI6vDUasXf9PnZVNwVCahdW0mMbEiMzEbeQAx8QJav4=";
       icon.hash = "sha256-zHI82IlPI0bs4oGqsZLeM8uSpELdZGa5V/wNvFOd8/A=";
     };
     uiFile = null;
@@ -181,10 +181,10 @@
     displayName = "FigCraft";
     genericName = "Interface Design Tool";
     comment = "Design and prototype user interfaces";
-    version = "0.18.1";
+    version = "0.19.0";
     sources = {
-      x86_64-linux.hash = "sha256-lYaULdYxuWtMVSKYjp6AITkHuAIv+vvKYko/wRrnqek=";
-      aarch64-linux.hash = "sha256-j92ff58OOP3venydMEmEUWd/SBo44dGEsYpd+FeZ7fc=";
+      x86_64-linux.hash = "sha256-O/VnzbN2zKAq2BP+ewu3Vk4tFOuU/6n4f+1YjnkdW1E=";
+      aarch64-linux.hash = "sha256-6sAodPhcyLQyWUijqi2VS+mU2MjLWUpYU28J9X/45xY=";
       icon.hash = "sha256-YQw68ZTWoI/dqj8VaTfftQqwbJ/rZYYst+uxFEZaMkM=";
     };
     configName = "FigCraft";
@@ -201,10 +201,10 @@
     displayName = "FilmCraft";
     genericName = "Video Editor";
     comment = "Edit video, color and sound";
-    version = "0.20.1";
+    version = "0.21.0";
     sources = {
-      x86_64-linux.hash = "sha256-SiWuyy6UgbZec1NSi8qeSoxTiN1V8Uhv/mRQLgi9+gI=";
-      aarch64-linux.hash = "sha256-SHwXUCgShd5n9odS4RVDMrCJk8la7itCceQWTsPDM2U=";
+      x86_64-linux.hash = "sha256-NHm1QTJfDOtjU6gyKvhbbk8U/gNfMiGQkG+NPPijuaU=";
+      aarch64-linux.hash = "sha256-01n404onNLdqscIL954gzR+uIN3CrorpVTMOzHcNMZ8=";
       icon.hash = "sha256-TvQVY5ZG4XNH+Z+0YiCmA9AkepjFVFu8gtLyUyX+a54=";
     };
     configPath = ".local/share";
@@ -221,10 +221,10 @@
     displayName = "GridCraft";
     genericName = "Spreadsheet";
     comment = "Calculate, analyse and chart data in workbooks";
-    version = "0.19.1";
+    version = "0.20.0";
     sources = {
-      x86_64-linux.hash = "sha256-WxzhCtbHotOJJJ39JZAQAUqF/OGqQsYn/EzaVxZx4iE=";
-      aarch64-linux.hash = "sha256-8v/Msp0LfDcFP8e9Br/79OKQfLLfLk9ZPPHf0FHgvV4=";
+      x86_64-linux.hash = "sha256-Hbv48Rp6Ovbf8rfQlBB6JuL/KlAU1fualVNwfA8dIjU=";
+      aarch64-linux.hash = "sha256-KERPsPCrO8blEav1PhXTj0QsU/H3fHQOotfAEt7sNK8=";
       icon.hash = "sha256-pMVfL1KJOzGYYrYQwAavg9qfCXpBErWpgri6lfQ9KFA=";
     };
     categories = [ "Office" "Spreadsheet" ];
@@ -241,10 +241,10 @@
     displayName = "LightCraft";
     genericName = "Photo Library and Raw Developer";
     comment = "Organise photos and develop raw files, non-destructively";
-    version = "0.21.1";
+    version = "0.22.0";
     sources = {
-      x86_64-linux.hash = "sha256-xCEtoid3oAANnrZshbeGXp6ZEfR6YCB9eFK3wGOtqKk=";
-      aarch64-linux.hash = "sha256-tEaBa6prxBUB6ecFxudXqFm8EDpjSK7BPoOMs3bcbiI=";
+      x86_64-linux.hash = "sha256-/8wsk8ghpJrqXa8/4W5JJQVdBRiJgi5YqxFa7hqjgdM=";
+      aarch64-linux.hash = "sha256-wrAknEkjsLDJrX1dECz/E8nmaQx0m2LZZwmijeFFdE8=";
       icon.hash = "sha256-EnhY5ZQgcEbHvppl0cQgu80VIujAaP7NwxAI+SPcnG0=";
     };
     prefsFile = null;
@@ -261,11 +261,11 @@
     displayName = "MailCraft";
     genericName = "Mail Client";
     comment = "Read and write mail, keep a calendar, contacts and tasks";
-    version = "0.14.0";
-    owner = "UCS-Care-Group";
+    version = "0.16.0";
+    owner = "UCSLabs";
     sources = {
-      x86_64-linux.hash = "sha256-hUOySbab1ITh+yA6NZDAwhAmYBOA+AsCsOUb0fc/xKY=";
-      aarch64-linux.hash = "sha256-C7vfHB2zRPTofYi02VVzyJ2a5b/MR/nEXgD68j2wy3s=";
+      x86_64-linux.hash = "sha256-LkickfPGkbkFY1QFwlS2WrAyatU8UENAvie2M1ttHtw=";
+      aarch64-linux.hash = "sha256-Hr3i849Ast7GU5X3tXOqCDEw7vEaiJWgN3LvRAN2TAg=";
       icon = {
         url = "https://raw.githubusercontent.com/UCS-Care-Group/mailcraft/refs/heads/main/assets/app-icon/hicolor/scalable/apps/io.github.billsecond.mailcraft.svg";
         hash = "sha256-sVP+1DXNXMXvpAhAiXe23rVJb0ryF/4ALD36efS5bFM=";
@@ -298,10 +298,10 @@
     displayName = "PdfCraft";
     genericName = "PDF Editor";
     comment = "Read, organize, combine, split and secure PDFs";
-    version = "0.21.1";
+    version = "0.23.2";
     sources = {
-      x86_64-linux.hash = "sha256-cwJ2zamt2z1I8mxgJobRj8W8Dr42CmCi9SLXDP1CjSE=";
-      aarch64-linux.hash = "sha256-40oTbx+aP+q9taTqj4+6G7PlrFTzliSQ5+BB/c9Y318=";
+      x86_64-linux.hash = "sha256-jZL9p9L20MYct1PwJUVBl6X0ttD+kPps6If9Kgp6VFk=";
+      aarch64-linux.hash = "sha256-Zc0wug5jXL7/s6IS4gEqpT521qNbxxu93X38E0pF0eY=";
       icon.hash = "sha256-J3RcAhgw+CwDOw8V8tjZ+OCZE4dDKXiH/34snn7Qado=";
     };
     noSettings = true;     # .ron configuration
@@ -335,11 +335,11 @@
     displayName = "SolidCraft";
     genericName = "3D CAD";
     comment = "Parametric 3D CAD: sketch, constrain, extrude, and change a parameter to rebuild";
-    version = "0.45.0";
+    version = "0.53.0";
     owner = "tangency-labs";
     sources = {
-      x86_64-linux.hash = "sha256-rEUzhf/UXtWcYQS8wwqgHLhTvP4zi96qfkLCTMbNHC8=";
-      aarch64-linux.hash = "sha256-+GMh8Irtty96PYJXFRZUg9YAlf+9enEM1iO1exH8YJs=";
+      x86_64-linux.hash = "sha256-VQc4Bq6A2AozPYvXiy8Ga7LL3EBu+hukaB4QTsot3os=";
+      aarch64-linux.hash = "sha256-35fjh3MaACNe91/CRiZSF5ky7qoNep7H91UzRdM3F4k=";
       icon = {
         url = "https://raw.githubusercontent.com/tangency-labs/solidcraft/refs/heads/main/assets/icons/app/linux/exports/hicolor/256x256/apps/io.tangencylabs.solidcraft.png";
         hash = "sha256-caPkknIFcc9XL6pR2Gp/916dfeoJFhQrUd6DW/hXxa8=";
@@ -357,11 +357,11 @@
     displayName = "SoundCraft";
     genericName = "Digital Audio Workstation";
     comment = "Record, edit and mix audio and MIDI";
-    version = "0.20.1";
+    version = "0.21.0";
     iconUrl = "https://raw.githubusercontent.com/storytold/soundcraft/refs/heads/main/assets/app-icon/icon.svg";
     sources = {
-      x86_64-linux.hash = "sha256-TbtAKkE+wqUxA7n6d9Y1bm/usIbZSXXJXmNcdLQ02vg=";
-      aarch64-linux.hash = "sha256-fa0KtRV7aeQ8DFQmZf1jxVcKbCihNexw8afw77zb5QM=";
+      x86_64-linux.hash = "sha256-JoRKKPuQoEkbnRcKnULBAvdb4tIzQTCbZnof1FzvYhA=";
+      aarch64-linux.hash = "sha256-xeTIVXgofSBFyHXgcGSRfPIr/YfDQdUkADF+HrpZiqk=";
       icon = {
         url = "https://raw.githubusercontent.com/storytold/soundcraft/refs/heads/main/assets/app-icon/icon.svg";
         hash = "sha256-NNwZQivzPcVyOezsAYBL9uoIUTiTF75v6bINEhduPBI=";
@@ -402,10 +402,10 @@
     displayName = "VectorCraft";
     genericName = "Vector Graphics Editor";
     comment = "Draw and edit vector illustrations, SVG and PDF";
-    version = "0.24.1";
+    version = "0.25.1";
     sources = {
-      x86_64-linux.hash = "sha256-vc5+gumB+fTtC/JfpvJeb+T6sn6JZB5vlIiZ4BsTpRQ=";
-      aarch64-linux.hash = "sha256-SbccWfjZmiiO6p6db1Ar3HLEjcizr9VNAEExAtuiWeE=";
+      x86_64-linux.hash = "sha256-osuFlL1/W7rrdLObSjZVYQJ8rNuGsSdczHEhzrz3/vQ=";
+      aarch64-linux.hash = "sha256-ZGtuPxXYZep5w7JAb4gzjhpUDMCK4GXiR8kXe0Qyuuw=";
       icon.hash = "sha256-fBaE9J6W/zSXDx0RqOYb7RQuHvKv69NPo8mSOcAG2VI=";
     };
     prefsFile = null;
@@ -417,10 +417,10 @@
     displayName = "WordCraft";
     genericName = "Word Processor";
     comment = "Write and design documents; open and save Word files";
-    version = "0.18.1";
+    version = "0.19.1";
     sources = {
-      x86_64-linux.hash = "sha256-u8XBWwbUQDz9WllHW9+SZKScK88fktEjMRtQqdzjyIg=";
-      aarch64-linux.hash = "sha256-EemhHA3JJMKiYSB9jPRe4jKTC/BpJTOi6YQjf2geBzw=";
+      x86_64-linux.hash = "sha256-EBdv+ouLTg0phRbGVrIBlZu4KARE8FnXuIOLamkVkN4=";
+      aarch64-linux.hash = "sha256-716JOpOU0DE2/oh8BWPnlaE4QonHXzv1AJWyoASNIIw=";
       icon.hash = "sha256-mmjLf30R335QARJdO9f60vXMTc2x32YAbLz66IfmG0Y=";
     };
     prefsFile = null;
